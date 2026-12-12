@@ -58,7 +58,7 @@ a:focus-visible, button:focus-visible, .project-card:focus-visible { outline: 3p
 .burger i:nth-child(1) { top: 0; }
 .burger i:nth-child(2) { top: 8px; }
 .burger i:nth-child(3) { top: 16px; }
-.navbar-toggler:not(.collapsed) .burger i:nth-child(1) { top: 8px; transform: rotate(45deg); }
+.navbar-toggler[aria-expanded="true"] .burger i:nth-child(1) { top: 8px; transform: rotate(45deg); }
 .navbar-toggler:not(.collapsed) .burger i:nth-child(2) { opacity: 0; }
 .navbar-toggler:not(.collapsed) .burger i:nth-child(3) { top: 8px; transform: rotate(-45deg); }
 @media (max-width: 991.98px) {
